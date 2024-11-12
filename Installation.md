@@ -116,5 +116,5 @@ python src/main.py
 ### Getting Help
 
 - Check [FAQ](FAQ.md)
-- Join our [Discord server](https://discord.gg/your-invite)
-- Open an [issue](https://github.com/your-username/devassist-bot/issues)
+- Join our [Discord server](https://discord.gg/9bPsjgnJ5v)
+- Open an [issue](https://github.com/Drago-03/IndieGO/issues)
