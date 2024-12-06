@@ -4,10 +4,10 @@ This guide provides detailed instructions for setting up the DevAssist Discord b
 
 ## Prerequisites
 
-- Python 3.8 or higher
+- Python 3.9 or higher
 - pip (Python package manager)
 - A Discord account and application
-- An OpenAI API key
+- Gemini and Anthropic Api key
 
 ## Step-by-Step Installation
 
