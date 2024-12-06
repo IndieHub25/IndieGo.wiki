@@ -31,8 +31,8 @@ brew install python git
 ### 2. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/devassist-bot.git
-cd devassist-bot
+git clone https://github.com/Drago-03/IndieGo.git
+cd IndieGo
 ```
 
 ### 3. Virtual Environment (Recommended)
@@ -64,13 +64,13 @@ pip install -r requirements.txt
 2. Edit `.env` with your credentials:
    ```env
    DISCORD_TOKEN=your_discord_token_here
-   OPENAI_API_KEY=your_openai_api_key_here
+   GEMINI_API_KEY=api_key_here
+   ANTHROPIC_API_KEY=API_KEY_HERE
    ```
 
 3. Configure `config.py`:
-   - Set ticket category ID
-   - Set staff role ID
-   - Adjust other settings as needed
+   - Adjust settings as needed
+   - Add team members list
 
 ### 6. Database Setup
 
