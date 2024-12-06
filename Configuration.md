@@ -8,7 +8,8 @@ This document details all configuration options for the DevAssist Discord bot.
 
 ```env
 DISCORD_TOKEN=your_discord_token_here
-OPENAI_API_KEY=your_openai_api_key_here
+ANTHROPIC_API_KEY=api_key_here
+GEMINI_API_KEY=api_key_here
 ```
 
 ### Optional Variables
